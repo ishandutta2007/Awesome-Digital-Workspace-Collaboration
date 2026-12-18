@@ -1,46 +1,48 @@
-# Awesome-Digital-Workspace-Collaboration
+<div align="center">
 
-## Top Digital Workspace & Collaboration Ecosystem
+![Awesome Digital Workspace & Collaboration Banner](./assets/banner.svg)
 
+<p>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Digital-Workspace-Collaboration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Digital-Workspace-Collaboration?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Digital-Workspace-Collaboration/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Digital-Workspace-Collaboration?style=flat-square&color=blue" alt="GitHub Forks" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub follwwers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+</div>
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+# 🚀 Awesome Digital Workspace & Collaboration
 
-*Focused on Real-Time Team Messaging, Collaborative Wikis & Docs, Infinite Whiteboards, Project & Task Tracking & Sovereign Office Suites*  
+**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects** for **Digital Workspaces**, **Team Collaboration**, **Real-Time Messaging**, **Collaborative Wikis & Docs**, **Infinite Whiteboards**, **Project & Task Tracking**, and **Sovereign Office Suites**.
 
-**Last updated: December 2026**
-
-
+> 📅 **Last updated: December 2026** | 🔍 *Keywords: digital workspace, team collaboration software, self-hosted Slack alternative, open-source Notion alternative, remote work tools, infinite whiteboard, project management*
 
 This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Digital Workspace & Collaboration**. These tools enable distributed and hybrid teams to communicate asynchronously and in real time, co-edit documents and spreadsheets, brainstorm on infinite visual canvases, manage tasks and sprint boards, host video meetings, and organize shared company knowledge bases.
 
+**Open-source emphasis**: Heavily expanded with major active projects for self-hosting—Notion/Confluence collaborative workspaces, Slack/Teams real-time messaging hubs, Miro-style visual whiteboards, Asana/ClickUp project trackers, and sovereign cloud office suites—ideal for engineering teams, IT architects, remote organizations, and privacy-conscious enterprises.
 
+---
 
-**Examples** include Intuit Workspaces, Slack, Microsoft Teams, Notion, Asana, Google Workspace, Miro, ClickUp, Confluence, and Monday.com (the category leaders). 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+---
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, Notion/Confluence collaborative workspaces, Slack/Teams real-time messaging hubs, Miro-style visual whiteboards, Asana/ClickUp project trackers, and sovereign cloud office suites — ideal for engineering teams, IT architects, remote organizations, and privacy-conscious enterprises.
+## 📊 Sector Overview & Market Dynamics
 
+The global **Digital Workplace** market is estimated at **$72.5B–$100.5B in 2026** (growing at ~19–23% CAGR), with the core **Collaboration Software** segment accounting for **$44B–$53.5B**. The sector exhibits **high concentration at the top**—where Microsoft, Google (Alphabet), Salesforce (Slack), and Atlassian capture roughly **68–70%** of core market revenue—paired with **moderate-to-high fragmentation at the edges** across specialized visual whiteboards, async wikis, project trackers, and AI-native workspace tools.
 
+---
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Starting Paid Tier | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,156 +57,62 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Miro](https://miro.com)** | Visual collaboration and infinite online whiteboard platform designed for distributed brainstorming, system architecture diagramming, agile retrospectives, and product planning. | Starter: $8/member/mo (annual) or $10/member/mo (monthly) | Free forever: 3 editable boards, unlimited team members, no private boards, ~10 Miro AI credits/mo | $600M+ ARR / $1.8B acquisition valuation |
 | **[ClickUp](https://clickup.com)** | All-in-one productivity platform combining hierarchical task management, docs, whiteboards, time tracking, and customizable dashboards in a single workspace. | Core (Unlimited): $7–$9/user/mo (annual) or $10–$12/user/mo (monthly) | Free forever: Unlimited users/tasks, 60–100 MB storage, 5 Spaces, 100 automations/mo, limited trial uses for Gantt/Custom Fields | $300M+ ARR / $4B valuation (Sep 2025) |
 
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Nextcloud Hub](https://github.com)**  
-
-  Flagship self-hosted open-source digital workspace uniting file sync/share, Nextcloud Talk video/chat, Nextcloud Office, Groupware (mail/calendar/contacts), Deck boards, and Collectives wikis.
-
-
-
-- **[Mattermost](https://github.com)**  
-
-  High-security, open-source Slack and Microsoft Teams alternative built for technical and operational teams featuring channels, threaded discussions, audio/screen share, and workflow playbooks.
-
-
-
-- **[Rocket.Chat](https://github.com)**  
-
-  Comprehensive open-source team communications platform offering persistent chat, video conferencing, federation, and strict self-hosted data sovereignty.
-
-
-
-- **[Zulip](https://github.com)**  
-
-  Open-source team chat platform distinguished by its unique topic-based threading model that keeps high-volume asynchronous team conversations structured and searchable.
-
-
-
-- **[Element / Matrix (`matrix-org/synapse`)](https://github.com)**  
-
-  Open-source, decentralized, end-to-end encrypted messaging and VoIP collaboration suite built on the Matrix open standard for sovereign cross-organization communication.
-
-
-
-- **[AppFlowy](https://github.com)**  
-
-  Leading open-source, privacy-first Notion alternative built with Flutter and Rust offering block-based documents, relational databases, Kanban boards, and self-hosted sync.
-
-
-
-- **[AFFiNE](https://github.com)**  
-
-  Local-first, open-source all-in-one knowledge workspace merging Notion-style docs, Airtable-like databases, and Miro-style infinite whiteboards into a single canvas.
-
-
-
-- **[Outline](https://github.com)**  
-
-  Fast, modern open-source team knowledge base and Confluence alternative built with React and Node.js featuring real-time multiplayer editing, slash commands, and SSO.
-
-
-
-- **[Docmost](https://github.com)**  
-
-  Open-source collaborative wiki and documentation workspace featuring real-time multiplayer editing, nested spaces, permissions management, and built-in diagramming.
-
-
-
-- **[BookStack](https://github.com)**  
-
-  Simple, self-hosted, opinionated open-source wiki and internal knowledge platform organizing documentation cleanly into Shelves, Books, Chapters, and Pages.
-
-
-
-- **[Excalidraw](https://github.com)**  
-
-  Virtual, hand-drawn-style open-source infinite whiteboard featuring end-to-end encrypted real-time multiplayer collaboration for system diagrams and wireframes.
-
-
-
-- **[tldraw](https://github.com)**  
-
-  Infinite canvas and collaborative digital whiteboard SDK and web app built in TypeScript with real-time multiplayer sync, rich shapes, and embeddable developer APIs.
-
-
-
-- **[Plane](https://github.com)**  
-
-  Modern, self-hosted open-source project and issue management platform offering Kanban boards, sprint cycles, modules, and collaborative pages as an alternative to Asana, Jira, and ClickUp.
-
-
-
-- **[Focalboard](https://github.com)**  
-
-  Open-source, self-hosted project management tool providing Kanban boards, table views, calendars, and personal/team task organization.
-
-
-
-- **[OpenProject](https://github.com)**  
-
-  Comprehensive open-source project and portfolio management suite featuring interactive Gantt charts, work breakdown structures, agile boards, and team wikis.
-
-
-
-- **[Vikunja](https://github.com)**  
-
-  Fast, self-hosted open-source to-do and task collaboration platform supporting list, Gantt, table, and Kanban views with team sharing.
-
-
-
-- **[Collabora Online](https://github.com)**  
-
-  Enterprise-ready open-source cloud office suite based on LibreOffice enabling real-time multiplayer editing of documents, spreadsheets, and presentations in the browser.
-
-
-
-- **[ONLYOFFICE Docs](https://github.com)**  
-
-  Self-hosted open-source collaborative office suite delivering high DOCX/XLSX/PPTX compatibility with real-time co-editing, comments, and version history.
-
-
-
-- **[Jitsi Meet](https://github.com)**  
-
-  Secure, scalable open-source WebRTC video conferencing and screen-sharing platform deployable on-premises with zero client software installation required.
-
-
-
-- **[CryptPad](https://github.com)**  
-
-  End-to-end encrypted, zero-knowledge open-source collaboration suite offering rich text documents, spreadsheets, Kanban boards, whiteboards, and forms.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[Huly](https://github.com)** — All-in-one open-source workspace combining Linear-style issue tracking, Slack-like team chat, Notion-like docs, and virtual office spaces.
-
-- **[Leantime](https://github.com)** — Open-source strategic project management and work collaboration system built for cross-functional teams with goal tracking, retrospectives, and whiteboards.
-
-- **[NocoDB](https://github.com)** — Open-source Airtable alternative turning PostgreSQL or MySQL into a collaborative smart spreadsheet workspace with views, forms, and automations.
-
-- **[Baserow](https://github.com)** — Open-source no-code collaborative database and project tracker offering real-time multiplayer rows, Kanban views, and APIs.
-
-- **[OwnCloud Infinite Scale (`owncloud/ocis`)](https://github.com)** — High-performance, cloud-native open-source file sync, share, and content collaboration platform written in Go.
-
-
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+Sorted by GitHub star count (descending):
+
+- **[Excalidraw (`excalidraw/excalidraw`)](https://github.com/excalidraw/excalidraw)** <a href="https://github.com/excalidraw/excalidraw/stargazers"><img src="https://img.shields.io/github/stars/excalidraw/excalidraw?style=social&color=white" alt="Stars" /></a> — Virtual, hand-drawn-style open-source infinite whiteboard featuring end-to-end encrypted real-time multiplayer collaboration for system diagrams and wireframes.
+- **[AppFlowy (`AppFlowy-IO/AppFlowy`)](https://github.com/AppFlowy-IO/AppFlowy)** <a href="https://github.com/AppFlowy-IO/AppFlowy/stargazers"><img src="https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white" alt="Stars" /></a> — Leading open-source, privacy-first Notion alternative built with Flutter and Rust offering block-based documents, relational databases, Kanban boards, and self-hosted sync.
+- **[AFFiNE (`toeverything/AFFiNE`)](https://github.com/toeverything/AFFiNE)** <a href="https://github.com/toeverything/AFFiNE/stargazers"><img src="https://img.shields.io/github/stars/toeverything/AFFiNE?style=social&color=white" alt="Stars" /></a> — Local-first, open-source all-in-one knowledge workspace merging Notion-style docs, Airtable-like databases, and Miro-style infinite whiteboards into a single canvas.
+- **[Plane (`makeplane/plane`)](https://github.com/makeplane/plane)** <a href="https://github.com/makeplane/plane/stargazers"><img src="https://img.shields.io/github/stars/makeplane/plane?style=social&color=white" alt="Stars" /></a> — Modern, self-hosted open-source project and issue management platform offering Kanban boards, sprint cycles, modules, and collaborative pages as an alternative to Asana, Jira, and ClickUp.
+- **[tldraw (`tldraw/tldraw`)](https://github.com/tldraw/tldraw)** <a href="https://github.com/tldraw/tldraw/stargazers"><img src="https://img.shields.io/github/stars/tldraw/tldraw?style=social&color=white" alt="Stars" /></a> — Infinite canvas and collaborative digital whiteboard SDK and web app built in TypeScript with real-time multiplayer sync, rich shapes, and embeddable developer APIs.
+- **[Rocket.Chat (`RocketChat/Rocket.Chat`)](https://github.com/RocketChat/Rocket.Chat)** <a href="https://github.com/RocketChat/Rocket.Chat/stargazers"><img src="https://img.shields.io/github/stars/RocketChat/Rocket.Chat?style=social&color=white" alt="Stars" /></a> — Comprehensive open-source team communications platform offering persistent chat, video conferencing, federation, and strict self-hosted data sovereignty.
+- **[Logseq (`logseq/logseq`)](https://github.com/logseq/logseq)** <a href="https://github.com/logseq/logseq/stargazers"><img src="https://img.shields.io/github/stars/logseq/logseq?style=social&color=white" alt="Stars" /></a> — Privacy-first, open-source knowledge management and collaboration platform featuring outliner-based note-taking, graph views, and PDF annotation.
+- **[Outline (`outline/outline`)](https://github.com/outline/outline)** <a href="https://github.com/outline/outline/stargazers"><img src="https://img.shields.io/github/stars/outline/outline?style=social&color=white" alt="Stars" /></a> — Fast, modern open-source team knowledge base and Confluence alternative built with React and Node.js featuring real-time multiplayer editing, slash commands, and SSO.
+- **[TriliumNext (`TriliumNext/Trilium`)](https://github.com/TriliumNext/Trilium)** <a href="https://github.com/TriliumNext/Trilium/stargazers"><img src="https://img.shields.io/github/stars/TriliumNext/Trilium?style=social&color=white" alt="Stars" /></a> — Hierarchical note-taking and knowledge base application built for organizing large personal and team knowledge repositories.
+- **[Nextcloud Hub (`nextcloud/server`)](https://github.com/nextcloud/server)** <a href="https://github.com/nextcloud/server/stargazers"><img src="https://img.shields.io/github/stars/nextcloud/server?style=social&color=white" alt="Stars" /></a> — Flagship self-hosted open-source digital workspace uniting file sync/share, Nextcloud Talk video/chat, Nextcloud Office, Groupware (mail/calendar/contacts), Deck boards, and Collectives wikis.
+- **[Mattermost (`mattermost/mattermost`)](https://github.com/mattermost/mattermost)** <a href="https://github.com/mattermost/mattermost/stargazers"><img src="https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white" alt="Stars" /></a> — High-security, open-source Slack and Microsoft Teams alternative built for technical and operational teams featuring channels, threaded discussions, audio/screen share, and workflow playbooks.
+- **[Huly (`hcengineering/platform`)](https://github.com/hcengineering/platform)** <a href="https://github.com/hcengineering/platform/stargazers"><img src="https://img.shields.io/github/stars/hcengineering/platform?style=social&color=white" alt="Stars" /></a> — All-in-one open-source project management and team collaboration platform designed as a unified alternative to Linear, Jira, Notion, and Slack.
+- **[Focalboard (`mattermost-community/focalboard`)](https://github.com/mattermost-community/focalboard)** <a href="https://github.com/mattermost-community/focalboard/stargazers"><img src="https://img.shields.io/github/stars/mattermost-community/focalboard?style=social&color=white" alt="Stars" /></a> — Open-source, self-hosted project management tool providing Kanban boards, table views, calendars, and personal/team task organization.
+- **[Zulip (`zulip/zulip`)](https://github.com/zulip/zulip)** <a href="https://github.com/zulip/zulip/stargazers"><img src="https://img.shields.io/github/stars/zulip/zulip?style=social&color=white" alt="Stars" /></a> — Open-source team chat platform distinguished by its unique topic-based threading model that keeps high-volume asynchronous team conversations structured and searchable.
+- **[Docmost (`docmost/docmost`)](https://github.com/docmost/docmost)** <a href="https://github.com/docmost/docmost/stargazers"><img src="https://img.shields.io/github/stars/docmost/docmost?style=social&color=white" alt="Stars" /></a> — Open-source collaborative wiki and documentation workspace featuring real-time multiplayer editing, nested spaces, permissions management, and built-in diagramming.
+- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** <a href="https://github.com/BookStackApp/BookStack/stargazers"><img src="https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white" alt="Stars" /></a> — Simple, self-hosted, opinionated open-source wiki and internal knowledge platform organizing documentation cleanly into Shelves, Books, Chapters, and Pages.
+- **[OpenProject (`opf/openproject`)](https://github.com/opf/openproject)** <a href="https://github.com/opf/openproject/stargazers"><img src="https://img.shields.io/github/stars/opf/openproject?style=social&color=white" alt="Stars" /></a> — Comprehensive open-source project and portfolio management suite featuring interactive Gantt charts, work breakdown structures, agile boards, and team wikis.
+- **[Element / Matrix (`element-hq/element-web`)](https://github.com/element-hq/element-web)** <a href="https://github.com/element-hq/element-web/stargazers"><img src="https://img.shields.io/github/stars/element-hq/element-web?style=social&color=white" alt="Stars" /></a> — Open-source, decentralized, end-to-end encrypted messaging and VoIP collaboration client built on the Matrix open standard for sovereign cross-organization communication.
+- **[CryptPad (`cryptpad/cryptpad`)](https://github.com/cryptpad/cryptpad)** <a href="https://github.com/cryptpad/cryptpad/stargazers"><img src="https://img.shields.io/github/stars/cryptpad/cryptpad?style=social&color=white" alt="Stars" /></a> — Zero-knowledge, end-to-end encrypted collaborative office suite supporting rich text, spreadsheets, code, Kanban boards, and forms.
+- **[Taiga (`taigaio/taiga-back`)](https://github.com/taigaio/taiga-back)** <a href="https://github.com/taigaio/taiga-back/stargazers"><img src="https://img.shields.io/github/stars/taigaio/taiga-back?style=social&color=white" alt="Stars" /></a> — Open-source agile project management web application built for Scrum and Kanban teams with sprint planning, backlogs, and issue tracking.
 
 **Frameworks for building custom systems**: Combine **Nextcloud Hub + Collabora Online** (sovereign cloud storage, calendar, and real-time office document co-editing), **Mattermost** or **Zulip** (real-time and threaded team messaging), **Outline** or **AFFiNE** (collaborative company wiki and infinite whiteboard), **Plane** (sprint and task tracking), and **Jitsi Meet** (self-hosted HD video conferencing) for a complete, 100% open-source Digital Workspace & Collaboration suite.
 
+---
 
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
+3. Submit a Pull Request!
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Digital-Workspace-Collaboration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Digital-Workspace-Collaboration&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Digital Workspace & Collaboration**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** it to customize for your team
+- 📢 **Sharing** it with your colleagues and network
+- ☕ **Buying me a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## ⚠️ Disclaimer
+
+All product names, logos, and brands are property of their respective owners. Pricing, free tier limits, and company metrics are based on publicly available data and may change over time.
