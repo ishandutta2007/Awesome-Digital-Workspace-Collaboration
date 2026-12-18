@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Intuit Workspaces](https://intuit.com)**  
-
-  Integrated financial and operational collaboration workspace uniting bookkeeping, cash-flow insights, document sharing, and team/advisor workflows for small businesses.
-
-
-
-- **[Slack (Salesforce)](https://slack.com)**  
-
-  Channel-based real-time messaging, Huddles audio/video collaboration, and workflow automation hub connecting teams with thousands of developer and business integrations.
-
-
-
-- **[Microsoft Teams](https://microsoft.com)**  
-
-  Unified enterprise collaboration suite combining persistent chat, HD video conferencing, SharePoint file co-authoring, and deep Microsoft 365 integration.
-
-
-
-- **[Notion](https://notion.so)**  
-
-  All-in-one connected workspace blending multiplayer wikis, relational databases, project trackers, and AI search into customizable modular pages.
-
-
-
-- **[Asana](https://asana.com)**  
-
-  Collaborative work management platform enabling teams to organize multi-stage projects, timelines, dependencies, workloads, and company-wide goals.
-
-
-
-- **[Google Workspace](https://google.com)**  
-
-  Cloud-native productivity and collaboration suite uniting Gmail, Google Docs, Sheets, Slides, Drive, and Google Meet with real-time multiplayer editing.
-
-
-
-- **[Miro](https://miro.com)**  
-
-  Visual collaboration and infinite online whiteboard platform designed for distributed brainstorming, system architecture diagramming, agile retrospectives, and product planning.
-
-
-
-- **[ClickUp](https://clickup.com)**  
-
-  All-in-one productivity platform combining hierarchical task management, docs, whiteboards, time tracking, and customizable dashboards in a single workspace.
-
-
-
-- **[Atlassian Confluence](https://atlassian.com)**  
-
-  Enterprise team workspace and knowledge management wiki tightly integrated with Jira for authoring technical specs, RFCs, meeting notes, and project documentation.
-
-
-
-- **[Monday.com](https://monday.com)**  
-
-  Flexible cloud work operating system empowering teams to build visual project boards, automated workflows, resource planners, and cross-functional dashboards.
+| Product | Description | Starting Paid Tier | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google Workspace](https://google.com)** | Cloud-native productivity and collaboration suite uniting Gmail, Google Docs, Sheets, Slides, Drive, and Google Meet with real-time multiplayer editing. | Business Starter: $7/user/mo (annual) or $8.40/user/mo (monthly) | 14-day free trial (up to 10 users, full paid tier access, credit card required) | $402.84B annual revenue (Alphabet FY25) |
+| **[Microsoft Teams](https://microsoft.com)** | Unified enterprise collaboration suite combining persistent chat, HD video conferencing, SharePoint file co-authoring, and deep Microsoft 365 integration. | Teams Essentials: $4/user/mo; Microsoft 365 Business Basic: $7/user/mo (annual) | Free forever (personal): 60-min group meetings, 100 participants, 5 GB OneDrive storage, no recording or admin center | $281.7B annual revenue (Microsoft FY25) |
+| **[Slack (Salesforce)](https://slack.com)** | Channel-based real-time messaging, Huddles audio/video collaboration, and workflow automation hub connecting teams with thousands of developer and business integrations. | Slack Pro: $7.25/user/mo (annual) or $8.75/user/mo (monthly) | Free forever: 90-day message/file history, 10 app integrations, 1:1 huddles only, 5 GB workspace storage, no guests | $37.9B annual revenue (Salesforce FY25) |
+| **[Intuit Workspaces](https://intuit.com)** | Integrated financial and operational collaboration workspace uniting bookkeeping, cash-flow insights, document sharing, and team/advisor workflows for small businesses. | QuickBooks Online Simple Start: $35/mo | Free forever (QuickBooks Free): 1 connected bank account, 2 invoices/mo, 1 estimate/mo; or 30-day free trial on paid plans | $18.8B annual revenue (Intuit FY25) |
+| **[Atlassian Confluence](https://atlassian.com)** | Enterprise team workspace and knowledge management wiki tightly integrated with Jira for authoring technical specs, RFCs, meeting notes, and project documentation. | Standard: ~$5.45–$7.15/user/mo (scales by team size) | Free forever: Up to 10 users, 2 GB file storage, 50 automation steps/mo, 3 whiteboards/user, no guest access or advanced permissions | $5.2B annual revenue (Atlassian FY25) |
+| **[Monday.com](https://monday.com)** | Flexible cloud work operating system empowering teams to build visual project boards, automated workflows, resource planners, and cross-functional dashboards. | Basic: $9/seat/mo (annual, 3-seat min) or $12/seat/mo (monthly) | Free forever: Up to 2 seats, 3 boards, 200 items total, Table & Kanban views only, no automations or integrations | $1.232B annual revenue (FY25) |
+| **[Asana](https://asana.com)** | Collaborative work management platform enabling teams to organize multi-stage projects, timelines, dependencies, workloads, and company-wide goals. | Starter: $10.99/user/mo (annual) | Free forever (Personal): Up to 2 users, unlimited tasks/projects, 100 MB/file, List/Board/Calendar views only, no Timeline/Gantt or rules | $723.8M annual revenue (FY25) |
+| **[Notion](https://notion.so)** | All-in-one connected workspace blending multiplayer wikis, relational databases, project trackers, and AI search into customizable modular pages. | Plus: $10/user/mo (annual) | Free forever: Unlimited blocks (1 user) or 1,000-block team limit (2+ users), 5 MB/file upload, 10 guests, 7-day page history | $600M+ ARR / $11B valuation (Dec 2025) |
+| **[Miro](https://miro.com)** | Visual collaboration and infinite online whiteboard platform designed for distributed brainstorming, system architecture diagramming, agile retrospectives, and product planning. | Starter: $8/member/mo (annual) or $10/member/mo (monthly) | Free forever: 3 editable boards, unlimited team members, no private boards, ~10 Miro AI credits/mo | $600M+ ARR / $1.8B acquisition valuation |
+| **[ClickUp](https://clickup.com)** | All-in-one productivity platform combining hierarchical task management, docs, whiteboards, time tracking, and customizable dashboards in a single workspace. | Core (Unlimited): $7–$9/user/mo (annual) or $10–$12/user/mo (monthly) | Free forever: Unlimited users/tasks, 60–100 MB storage, 5 Spaces, 100 automations/mo, limited trial uses for Gantt/Custom Fields | $300M+ ARR / $4B valuation (Sep 2025) |
 
 
 
