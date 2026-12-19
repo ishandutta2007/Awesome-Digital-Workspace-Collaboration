@@ -61,7 +61,7 @@ The global **Digital Workplace** market is estimated at **$72.5B–$100.5B in 20
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
 - **[Excalidraw (`excalidraw/excalidraw`)](https://github.com/excalidraw/excalidraw)** <a href="https://github.com/excalidraw/excalidraw/stargazers"><img src="https://img.shields.io/github/stars/excalidraw/excalidraw?style=social&color=white" alt="Stars" /></a> — Virtual, hand-drawn-style open-source infinite whiteboard featuring end-to-end encrypted real-time multiplayer collaboration for system diagrams and wireframes.
 - **[AppFlowy (`AppFlowy-IO/AppFlowy`)](https://github.com/AppFlowy-IO/AppFlowy)** <a href="https://github.com/AppFlowy-IO/AppFlowy/stargazers"><img src="https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white" alt="Stars" /></a> — Leading open-source, privacy-first Notion alternative built with Flutter and Rust offering block-based documents, relational databases, Kanban boards, and self-hosted sync.
